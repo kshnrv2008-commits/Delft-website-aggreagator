@@ -1,0 +1,146 @@
+{
+  "last_updated": "2026-12-14T00:37:59.911252",
+  "events": [
+    {
+      "id": "4447f8df5fc9582bbd59f7f85ae16734",
+      "title": "WOODSTECK 2027",
+      "type": "Club party",
+      "info": "live muziek van toen en nu",
+      "place": "Steck, Delft",
+      "source": "Steck",
+      "url": "https://shop.steck.nl/home/woodsteck2027/date/224/2027-01-24",
+      "start_time": "2026-01-24T14:00:00",
+      "end_time": "2026-01-24T23:00:00",
+      "tickets": [
+        {
+          "price": null,
+          "details": [
+            "Check website"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4df3a3d908a7aeb04c62181af816744d",
+      "title": "LunCH Lecture DOW Benelux",
+      "type": "Career",
+      "info": "LunCH Lecture DOW Benelux",
+      "place": "LunCH Lecture DOW Benelux",
+      "source": "W.I.S.V. 'Christiaan Huygens'",
+      "url": "https://ch.tudelft.nl/events/",
+      "start_time": "2026-12-15T12:40:00",
+      "end_time": "2026-12-15T13:30:00",
+      "tickets": []
+    },
+    {
+      "id": "28236d1fe7aa8ac7c5969678bdf1b69f",
+      "title": "Existential Tuesdays | How have afterlife beliefs shaped civilization?",
+      "type": "Existential Tuesdays",
+      "info": "Language: English Is there an afterlife?",
+      "place": "The Nook, TU Delft Library",
+      "source": "Studium Generale",
+      "url": "https://www.tudelft.nl/evenementen/2026/sg/12-dec/how-have-afterlife-beliefs-shaped-civilization",
+      "start_time": "2026-12-15T12:45:00",
+      "end_time": "2026-12-15T13:45:00",
+      "tickets": []
+    },
+    {
+      "id": "dca5445de3cbe031bce983cb2c8f3bb3",
+      "title": "SG meets Lumen | La Bola Negra",
+      "type": "Film",
+      "info": "Language: English Lumen x Studium Generale is back! Our monthly collaboration once again brings you the freshest and most exciting voices in contemporary cinema. This time, we’re presenting a special early preview of t...",
+      "place": "Filmhuis Lumen",
+      "source": "Studium Generale",
+      "url": "https://www.tudelft.nl/evenementen/2026/sg/12-dec/la-bola-negra",
+      "start_time": "2026-12-16T20:30:00",
+      "end_time": "2026-12-16T21:30:00",
+      "tickets": []
+    },
+    {
+      "id": "23b5216c7c8a58b37015108d97edc994",
+      "title": "Christmas Cookies with BEST Delft",
+      "type": "Event",
+      "info": "Get into the holiday spirit with a cozy evening of baking and international flavours! Together with student association BEST Delft, we’re giving a global twist to Christmas cookies, a fun way to relax, meet new people, and kick off the festive season.",
+      "place": "Taste + Kitchen",
+      "source": "X TU Delft",
+      "url": "https://www.x.tudelft.nl/en/activity/christmas-cookies-with-best-delft",
+      "start_time": "2026-12-17T19:00:00",
+      "end_time": "2026-12-17T20:00:00",
+      "tickets": [
+        {
+          "price": 17.0,
+          "details": [
+            "employees €15,50 and external"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2a4a07edb8d5c97caa701637368fa44",
+      "title": "Jam Session",
+      "type": "Event",
+      "info": "Whether you're looking to meet fellow musicians, improve your playing, or simply enjoy making music in a welcoming environment, these jam sessions are for you.",
+      "place": "Whether you're looking to meet fellow musicians, improve your playing, or simply enjoy making music in a welcoming environment, these jam sessions are for you.",
+      "source": "X TU Delft",
+      "url": "https://www.x.tudelft.nl/en/activity/jam-session",
+      "start_time": "2026-12-17T19:00:00",
+      "end_time": "2026-12-17T20:00:00",
+      "tickets": []
+    },
+    {
+      "id": "66db4458b1f81465e53913a48b79c868",
+      "title": "VROEG PIEKEN",
+      "type": "Club party",
+      "info": "Zin om vroeg te dansen? Kom naar Vroeg Pieken!",
+      "place": "Steck, Delft",
+      "source": "Steck",
+      "url": "https://shop.steck.nl/home/vroeg-pieken-4/date/219/2026-12-18",
+      "start_time": "2026-12-18T19:30:00",
+      "end_time": "2026-12-19T00:00:00",
+      "tickets": [
+        {
+          "price": null,
+          "details": [
+            "Check website"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9ad77e106fcc922b919688713d0fafe4",
+      "title": "Lustrum - Cabaret Night",
+      "type": "Social",
+      "info": "Join the Lustrum Cabaret Night organised by the LuCie",
+      "place": "Join the Lustrum Cabaret Night organised by the LuCie",
+      "source": "W.I.S.V. 'Christiaan Huygens'",
+      "url": "https://ch.tudelft.nl/events/",
+      "start_time": "2027-01-05T17:00:00",
+      "end_time": "2027-01-05T22:00:00",
+      "tickets": []
+    },
+    {
+      "id": "745b385415b6d5708e0941cdb530f449",
+      "title": "CHess tournament",
+      "type": "Social",
+      "info": "CHess tournament",
+      "place": "CHess tournament",
+      "source": "W.I.S.V. 'Christiaan Huygens'",
+      "url": "https://ch.tudelft.nl/events/",
+      "start_time": "2027-01-10T12:00:00",
+      "end_time": "2027-01-10T18:00:00",
+      "tickets": []
+    },
+    {
+      "id": "04caf46129a0da5f374b80c6ce228eeb",
+      "title": "Game Nights: Pubquiz",
+      "type": "Event",
+      "info": "In for a fun and cosy night at X? Join us for a relaxed pubquiz night in Cafe X! No matter if you’re a beginner or advanced pubquiz player -- our game leaders will make sure everyone can join in!",
+      "place": "Cafe X",
+      "source": "X TU Delft",
+      "url": "https://www.x.tudelft.nl/en/activity/game-nights-pubquiz",
+      "start_time": "2027-12-11T19:00:00",
+      "end_time": "2027-12-11T20:00:00",
+      "tickets": []
+    }
+  ]
+}
