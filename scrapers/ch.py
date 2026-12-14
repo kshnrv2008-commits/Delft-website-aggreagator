@@ -1,3 +1,5 @@
+from xxlimited_35 import Null
+
 import requests
 from bs4 import BeautifulSoup
 from datetime import datetime
@@ -9,9 +11,9 @@ from scrapers.x import handle_price
 
 def parse_event_card(event) -> "Event":
 
-
-    event_title = elem.get_text(strip = True) if (elem := event.find("h5", {"class": "col-12 card-title mb-1"})) else "General"
-    event_type = elem.get_text(strip = True) if (elem := event.find("div", {"class": "badge badge-secondary text-white"})) else "General"
+    event_a_tag = event.find("a", {"class": "text-reset event-title-link"})
+    event_title = event_a_tag.get_text(strip=True) if event_a_tag else "general"
+    event_type = elem.get_text(strip = True) if (elem := event.find("div", class_= lambda x: x and "badge badge-category" in x)) else "General"
 
     time = event.find("i", class_ = lambda c: c and "fa-calendar" in c)
     if time:
@@ -20,13 +22,18 @@ def parse_event_card(event) -> "Event":
     else:
         event_time = "NOT LISTED"
 
-    event_date_time = datetime.strptime(event_time, "%Y-%m-%d @ %H:%M")
+    event_date_time = event_time.split(", ")
+    event_start_time = datetime.strptime(f'{event_date_time[0]} {event_date_time[1][:5]}', "%a %d %b %Y %H:%M")
+    try:
+        event_end_time = datetime.strptime(f'{event_date_time[0]} {event_date_time[1][6:11]}', "%a %d %b %Y %H:%M")
+    except IndexError as e:
+        event_end_time = Null
 
 
 
     event_info = elem.get_text(strip = True) if (elem := event.find("span", {"data-markdown": "enable"})) else "General"
 
-    icon = event.find("i", class_= lambda c: c and "fa-map-marker" in c)
+    icon = event.find("i", class_= lambda c: c and "fa-info" in c)
     if icon:
         span = icon.find_next_sibling("span")
         event_place = span.get_text(strip = True) if span else "Check on the website"
@@ -35,17 +42,19 @@ def parse_event_card(event) -> "Event":
 
 
 
-    event_sub_info = event.find_all("div", {"class": "card-body bg-transparent text-center my-4"})
+    event_sub_info = event.find("ul", {"class": "list-group"})
     tickets = []
-    for info in event_sub_info:
-        price = elem.get_text(strip = True) if(elem := info.find("h1")) else "Unknown"
-        price = handle_price(price)
-        restrictions = info.find_all("small")
-        split = [res.get_text().split() for res in restrictions if res.get_text()]
-        details = [" ".join(s) for s in split]
-        tickets.append(TicketOption(price, details))
+    if event_sub_info:
 
-    return Event(event_title, event_type, event_info, event_place, "W.I.S.V. 'Christiaan Huygens'", "https://ch.tudelft.nl/events/", event_date_time, tickets)
+        for info in event_sub_info.find_all("il", class_ = "list-group-item"):
+            price = elem.get_text(strip = True) if(elem := info.find("span", class_= "text-nowrap ml-2")) else "Unknown"
+            price = handle_price(price)
+            restrictions = info.find_all("small", class_="d-block text-muted mb-2")
+            split = [res.get_text().split() for res in restrictions if res.get_text()]
+            details = [" ".join(s) for s in split]
+            tickets.append(TicketOption(price, details))
+
+    return Event(event_title, event_type, event_info, event_place, "W.I.S.V. 'Christiaan Huygens'", "https://ch.tudelft.nl/events/", event_start_time, tickets, event_end_time)
 
 def scrape_ch_events() -> list[Event]:
     url = "https://ch.tudelft.nl/events/"

@@ -1,3 +1,4 @@
+import re
 import time
 import traceback
 import urllib.parse
@@ -57,14 +58,28 @@ def parse_x_detail_page(url, title, kind):
     else:
         description = ""
 
-    p_tag = soup.find("h2", string= lambda x: x and "Practical information" in x).find_next_sibling("p")
-    if not p_tag: return None
+    h2 = soup.find("h2", string= lambda x: x and "Practical information" in x)
+    p_tag = h2.find_next_sibling("p") if h2 else None
+    if not p_tag:
+        content = soup.find("div", class_ = "has-user-content")
+        if content:
+            p_tag = content.find(
+                "p",
+                string=re.compile(r"\|.*\b\d{1,2}[:.]\d{2}\b")
+            )
+    if not p_tag:
+        return None
     for br in p_tag.find_all("br"):
         br.replace_with("\n")
     raw_text = p_tag.get_text().splitlines()[0]
+
     practical_info = [part.strip() for part in raw_text.split("|")]
 
-    date_no_weekday = practical_info[0].split(" ", 1)[1]
+    first_token = practical_info[0].split(" ", 1)[0]
+    if first_token.isdigit():
+        date_no_weekday = practical_info[0]
+    else:
+        date_no_weekday = practical_info[0].split(" ", 1)[1]
     time_str = f"{practical_info[1][:2]}:{practical_info[1][3:5]}"
     raw_date = f"{date_no_weekday} {time_str}"
     try:

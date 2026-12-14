@@ -16,7 +16,10 @@ def export_events(events, file="events.ics"):
                                      f"{event.start_time.isoformat()}".encode()).hexdigest() + "@delfteventbot")
         ics_ev.add("dtstamp", datetime.now(timezone.utc))
         ics_ev.add("dtstart", event.start_time)
-        ics_ev.add("dtend", event.start_time + timedelta(hours = 1))
+        if event.endtime is not None:
+            ics_ev.add("dtend", event.endtime)
+        else:
+            ics_ev.add("dtend", event.start_time + timedelta(hours = 1))
         ics_ev.add("summary", f"[{event.source}] {event.title}")
         ics_ev.add("location", event.place)
         ics_ev.add("description", f"{event.type} {event.info}\n\n{event.url}")

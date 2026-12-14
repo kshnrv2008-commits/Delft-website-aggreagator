@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delft Events</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: #0E0E10;
+            background-image: radial-gradient(ellipse 80% 45% at 50% -15%, rgba(234, 88, 12, 0.07), transparent);
+            color: #F4F4F5;
+        }
+        .font-mono-meta {
+            font-family: 'JetBrains Mono', monospace;
+        }
+    </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-[#EA580C]/30 selection:text-white">
+
+    <header class="sticky top-0 z-20 border-b border-white/[0.08] bg-[#0E0E10]/85 backdrop-blur-md">
+        <div class="max-w-6xl mx-auto px-5 py-4 flex flex-col gap-4">
+            <!-- Top Row: Title + Export Action -->
+            <div class="flex items-center justify-between gap-4">
+                <div class="flex items-center gap-3">
+                    <span class="h-2 w-2 rounded-full bg-[#EA580C] shadow-[0_0_8px_rgba(234,88,12,0.7)]"></span>
+                    <h1 class="text-lg font-semibold tracking-tight text-[#F4F4F5]">Delft Events</h1>
+                    <span id="visible-count" class="font-mono-meta text-xs text-[#9CA3AF] px-2 py-0.5 rounded border border-white/[0.08] bg-white/[0.03]">0 events</span>
+                </div>
+
+                <button id="export-btn"
+                    class="bg-[#C2410C] hover:bg-[#EA580C] disabled:opacity-40 text-white text-xs font-medium px-3.5 py-2 rounded-md transition cursor-pointer shadow-[0_1px_0_0_rgba(255,255,255,0.12)_inset]">
+                    Export .ics (<span id="selected-count">0</span>)
+                </button>
+            </div>
+
+            <!-- Second Row: Rational Filter Controls -->
+            <div class="flex flex-wrap items-center gap-2.5">
+                <input type="text" id="search-input" placeholder="Filter by title, venue, keyword..."
+                    class="bg-white/[0.04] border border-white/[0.09] focus:border-[#EA580C] rounded-md px-3 py-1.5 text-xs text-[#F4F4F5] placeholder-[#71717A] w-full sm:w-64 focus:outline-none transition">
+
+                <select id="price-filter"
+                    class="bg-[#1C1D21] border border-white/[0.09] focus:border-[#EA580C] rounded-md px-2.5 py-1.5 text-xs text-[#E4E4E7] focus:outline-none cursor-pointer">
+                    <option value="all">Price: Any</option>
+                    <option value="free">Price: Free</option>
+                    <option value="5">Price: ≤ €5</option>
+                </select>
+
+                <!-- Source Toggle Pills with Custom Circle Checkboxes -->
+                <div id="source-filters" class="flex flex-wrap items-center gap-1.5 text-xs">
+                    <label class="flex items-center gap-2 px-2.5 py-1.5 rounded-md border border-white/[0.08] bg-white/[0.03] hover:bg-white/[0.06] text-[#D4D4D8] cursor-pointer transition select-none">
+                        <input type="checkbox" class="source-checkbox sr-only peer" value="Steck" checked>
+                        <span class="h-2.5 w-2.5 rounded-full border border-zinc-500 peer-checked:border-[#EA580C] peer-checked:bg-[#EA580C] transition"></span>
+                        <span>Steck</span>
+                    </label>
+                    <label class="flex items-center gap-2 px-2.5 py-1.5 rounded-md border border-white/[0.08] bg-white/[0.03] hover:bg-white/[0.06] text-[#D4D4D8] cursor-pointer transition select-none">
+                        <input type="checkbox" class="source-checkbox sr-only peer" value="X TU Delft" checked>
+                        <span class="h-2.5 w-2.5 rounded-full border border-zinc-500 peer-checked:border-[#EA580C] peer-checked:bg-[#EA580C] transition"></span>
+                        <span>X TU Delft</span>
+                    </label>
+                    <label class="flex items-center gap-2 px-2.5 py-1.5 rounded-md border border-white/[0.08] bg-white/[0.03] hover:bg-white/[0.06] text-[#D4D4D8] cursor-pointer transition select-none">
+                        <input type="checkbox" class="source-checkbox sr-only peer" value="Studium Generale" checked>
+                        <span class="h-2.5 w-2.5 rounded-full border border-zinc-500 peer-checked:border-[#EA580C] peer-checked:bg-[#EA580C] transition"></span>
+                        <span>Studium Generale</span>
+                    </label>
+                    <label class="flex items-center gap-2 px-2.5 py-1.5 rounded-md border border-white/[0.08] bg-white/[0.03] hover:bg-white/[0.06] text-[#D4D4D8] cursor-pointer transition select-none">
+                        <input type="checkbox" class="source-checkbox sr-only peer" value="W.I.S.V. 'Christiaan Huygens'" checked>
+                        <span class="h-2.5 w-2.5 rounded-full border border-zinc-500 peer-checked:border-[#EA580C] peer-checked:bg-[#EA580C] transition"></span>
+                        <span>CH</span>
+                    </label>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main id="events-grid" class="max-w-6xl mx-auto px-5 py-7 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <!-- Event cards render here -->
+    </main>
+
+    <script src="./static/app.js"></script>
+</body>
+</html>
