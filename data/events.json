@@ -1,44 +1,6 @@
 {
-  "last_updated": "2026-12-16T02:45:25.814374",
+  "last_updated": "2026-12-16T17:44:54.498674",
   "events": [
-    {
-      "id": "f69599eaa53006884f9a0d7787c7fad9",
-      "title": "FLATSTYLE 2027 After party",
-      "type": "Club party",
-      "info": "FLATSTYLE 2027 After party",
-      "place": "Steck, Delft",
-      "source": "Steck",
-      "url": "https://shop.steck.nl/home/flatstyle-2027-afterparty/date/227/2027-01-09",
-      "start_time": "2026-01-09T23:00:00",
-      "end_time": "2026-01-10T04:00:00",
-      "tickets": [
-        {
-          "price": null,
-          "details": [
-            "Check website"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4447f8df5fc9582bbd59f7f85ae16734",
-      "title": "WOODSTECK 2027",
-      "type": "Club party",
-      "info": "live muziek van toen en nu",
-      "place": "Steck, Delft",
-      "source": "Steck",
-      "url": "https://shop.steck.nl/home/woodsteck2027/date/224/2027-01-24",
-      "start_time": "2026-01-24T14:00:00",
-      "end_time": "2026-01-24T23:00:00",
-      "tickets": [
-        {
-          "price": null,
-          "details": [
-            "Check website"
-          ]
-        }
-      ]
-    },
     {
       "id": "dca5445de3cbe031bce983cb2c8f3bb3",
       "title": "SG meets Lumen | La Bola Negra",
@@ -81,25 +43,6 @@
       "start_time": "2026-12-17T19:00:00",
       "end_time": "2026-12-17T20:00:00",
       "tickets": []
-    },
-    {
-      "id": "66db4458b1f81465e53913a48b79c868",
-      "title": "VROEG PIEKEN",
-      "type": "Club party",
-      "info": "Zin om vroeg te dansen? Kom naar Vroeg Pieken!",
-      "place": "Steck, Delft",
-      "source": "Steck",
-      "url": "https://shop.steck.nl/home/vroeg-pieken-4/date/219/2026-12-18",
-      "start_time": "2026-12-18T19:30:00",
-      "end_time": "2026-12-19T00:00:00",
-      "tickets": [
-        {
-          "price": null,
-          "details": [
-            "Check website"
-          ]
-        }
-      ]
     },
     {
       "id": "69f1b1eaad3909d043fc103ba822d143",
