@@ -1,6 +1,25 @@
 {
-  "last_updated": "2026-12-14T11:31:38.349212",
+  "last_updated": "2026-12-16T02:45:25.814374",
   "events": [
+    {
+      "id": "f69599eaa53006884f9a0d7787c7fad9",
+      "title": "FLATSTYLE 2027 After party",
+      "type": "Club party",
+      "info": "FLATSTYLE 2027 After party",
+      "place": "Steck, Delft",
+      "source": "Steck",
+      "url": "https://shop.steck.nl/home/flatstyle-2027-afterparty/date/227/2027-01-09",
+      "start_time": "2026-01-09T23:00:00",
+      "end_time": "2026-01-10T04:00:00",
+      "tickets": [
+        {
+          "price": null,
+          "details": [
+            "Check website"
+          ]
+        }
+      ]
+    },
     {
       "id": "4447f8df5fc9582bbd59f7f85ae16734",
       "title": "WOODSTECK 2027",
@@ -19,30 +38,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "4df3a3d908a7aeb04c62181af816744d",
-      "title": "LunCH Lecture DOW Benelux",
-      "type": "Career",
-      "info": "LunCH Lecture DOW Benelux",
-      "place": "LunCH Lecture DOW Benelux",
-      "source": "W.I.S.V. 'Christiaan Huygens'",
-      "url": "https://ch.tudelft.nl/events/",
-      "start_time": "2026-12-15T12:40:00",
-      "end_time": "2026-12-15T13:30:00",
-      "tickets": []
-    },
-    {
-      "id": "28236d1fe7aa8ac7c5969678bdf1b69f",
-      "title": "Existential Tuesdays | How have afterlife beliefs shaped civilization?",
-      "type": "Existential Tuesdays",
-      "info": "Language: English Is there an afterlife?",
-      "place": "The Nook, TU Delft Library",
-      "source": "Studium Generale",
-      "url": "https://www.tudelft.nl/evenementen/2026/sg/12-dec/how-have-afterlife-beliefs-shaped-civilization",
-      "start_time": "2026-12-15T12:45:00",
-      "end_time": "2026-12-15T13:45:00",
-      "tickets": []
     },
     {
       "id": "dca5445de3cbe031bce983cb2c8f3bb3",
@@ -115,6 +110,18 @@
       "source": "W.I.S.V. 'Christiaan Huygens'",
       "url": "https://ch.tudelft.nl/events/",
       "start_time": "2027-01-05T19:00:00",
+      "end_time": "2027-01-05T21:00:00",
+      "tickets": []
+    },
+    {
+      "id": "dc01b15c9edcf972bad914ec847c1b46",
+      "title": "S4S Talks | Artificial Impact",
+      "type": "Event",
+      "info": "Language: English AI is developing at lightning speed, but what does this actually mean for our planet? And how can we leverage AI to contribute to a more sustainable future?",
+      "place": "Theater de Veste",
+      "source": "Studium Generale",
+      "url": "https://www.tudelft.nl/evenementen/2027/sg/jan/s4s-talks-artificial-impact",
+      "start_time": "2027-01-05T20:00:00",
       "end_time": "2027-01-05T21:00:00",
       "tickets": []
     },
