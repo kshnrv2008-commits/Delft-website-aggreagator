@@ -1,36 +1,100 @@
 {
-  "last_updated": "2026-12-17T13:56:34.890568",
+  "last_updated": "2026-12-18T13:34:13.330991",
   "events": [
     {
-      "id": "23b5216c7c8a58b37015108d97edc994",
-      "title": "Christmas Cookies with BEST Delft",
-      "type": "Event",
-      "info": "Get into the holiday spirit with a cozy evening of baking and international flavours! Together with student association BEST Delft, we’re giving a global twist to Christmas cookies, a fun way to relax, meet new people, and kick off the festive season.",
-      "place": "Taste + Kitchen",
-      "source": "X TU Delft",
-      "url": "https://www.x.tudelft.nl/en/activity/christmas-cookies-with-best-delft",
-      "start_time": "2026-12-17T19:00:00",
-      "end_time": "2026-12-17T20:00:00",
+      "id": "f69599eaa53006884f9a0d7787c7fad9",
+      "title": "FLATSTYLE 2027 After party",
+      "type": "Club party",
+      "info": "FLATSTYLE 2027 After party",
+      "place": "Steck, Delft",
+      "source": "Steck",
+      "url": "https://shop.steck.nl/home/flatstyle-2027-afterparty/date/227/2027-01-09",
+      "start_time": "2026-01-09T23:00:00",
+      "end_time": "2026-01-10T04:00:00",
       "tickets": [
         {
-          "price": 17.0,
+          "price": null,
           "details": [
-            "employees €15,50 and external"
+            "Check website"
           ]
         }
       ]
     },
     {
-      "id": "a2a4a07edb8d5c97caa701637368fa44",
-      "title": "Jam Session",
-      "type": "Event",
-      "info": "Whether you're looking to meet fellow musicians, improve your playing, or simply enjoy making music in a welcoming environment, these jam sessions are for you.",
-      "place": "Whether you're looking to meet fellow musicians, improve your playing, or simply enjoy making music in a welcoming environment, these jam sessions are for you.",
-      "source": "X TU Delft",
-      "url": "https://www.x.tudelft.nl/en/activity/jam-session",
-      "start_time": "2026-12-17T19:00:00",
-      "end_time": "2026-12-17T20:00:00",
-      "tickets": []
+      "id": "4447f8df5fc9582bbd59f7f85ae16734",
+      "title": "WOODSTECK 2027",
+      "type": "Club party",
+      "info": "live muziek van toen en nu",
+      "place": "Steck, Delft",
+      "source": "Steck",
+      "url": "https://shop.steck.nl/home/woodsteck2027/date/224/2027-01-24",
+      "start_time": "2026-01-24T14:00:00",
+      "end_time": "2026-01-24T23:00:00",
+      "tickets": [
+        {
+          "price": null,
+          "details": [
+            "Check website"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "50e43bc598604b3ff50c4e581be10a8d",
+      "title": "VROEG PIEKEN | 5 februari",
+      "type": "Club party",
+      "info": "Zin om vroeg te dansen? Kom naar Vroeg Pieken!",
+      "place": "Steck, Delft",
+      "source": "Steck",
+      "url": "https://shop.steck.nl/home/vroeg-pieken-6/date/228/2027-02-05",
+      "start_time": "2026-02-05T19:30:00",
+      "end_time": "2026-02-06T00:00:00",
+      "tickets": [
+        {
+          "price": null,
+          "details": [
+            "Check website"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "42d1819954f8f7233deb7d6401a9b78e",
+      "title": "STECK Blues Jam Sessie 2027",
+      "type": "Club party",
+      "info": "o.l.v. Harold van Dorth en Loek van der Knaap",
+      "place": "Steck, Delft",
+      "source": "Steck",
+      "url": "https://shop.steck.nl/home/steck-blues-jam-sessie-2027/date/226/2027-02-13",
+      "start_time": "2026-02-13T19:00:00",
+      "end_time": "2026-02-13T21:00:00",
+      "tickets": [
+        {
+          "price": null,
+          "details": [
+            "Check website"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "66db4458b1f81465e53913a48b79c868",
+      "title": "VROEG PIEKEN",
+      "type": "Club party",
+      "info": "Zin om vroeg te dansen? Kom naar Vroeg Pieken!",
+      "place": "Steck, Delft",
+      "source": "Steck",
+      "url": "https://shop.steck.nl/home/vroeg-pieken-4/date/219/2026-12-18",
+      "start_time": "2026-12-18T19:30:00",
+      "end_time": "2026-12-19T00:00:00",
+      "tickets": [
+        {
+          "price": null,
+          "details": [
+            "Check website"
+          ]
+        }
+      ]
     },
     {
       "id": "69f1b1eaad3909d043fc103ba822d143",
@@ -78,6 +142,18 @@
       "url": "https://ch.tudelft.nl/events/",
       "start_time": "2027-01-10T12:00:00",
       "end_time": "2027-01-10T18:00:00",
+      "tickets": []
+    },
+    {
+      "id": "51ca24b8a382a77e7eda6862edc0d0e1",
+      "title": "Freshmen Dinner",
+      "type": "Social",
+      "info": "Freshmen Dinner",
+      "place": "Freshmen Dinner",
+      "source": "W.I.S.V. 'Christiaan Huygens'",
+      "url": "https://ch.tudelft.nl/events/",
+      "start_time": "2027-01-13T18:00:00",
+      "end_time": "2027-01-13T22:00:00",
       "tickets": []
     },
     {
