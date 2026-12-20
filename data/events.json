@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T12:54:46.110340",
+  "last_updated": "2026-12-20T12:59:41.882643",
   "events": [
     {
       "id": "f69599eaa53006884f9a0d7787c7fad9",
@@ -68,25 +68,6 @@
       "url": "https://shop.steck.nl/home/steck-blues-jam-sessie-2027/date/226/2027-02-13",
       "start_time": "2026-02-13T19:00:00",
       "end_time": "2026-02-13T21:00:00",
-      "tickets": [
-        {
-          "price": null,
-          "details": [
-            "Check website"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "66db4458b1f81465e53913a48b79c868",
-      "title": "VROEG PIEKEN",
-      "type": "Club party",
-      "info": "Zin om vroeg te dansen? Kom naar Vroeg Pieken!",
-      "place": "Steck, Delft",
-      "source": "Steck",
-      "url": "https://shop.steck.nl/home/vroeg-pieken-4/date/219/2026-12-18",
-      "start_time": "2026-12-18T19:30:00",
-      "end_time": "2026-12-19T00:00:00",
       "tickets": [
         {
           "price": null,
