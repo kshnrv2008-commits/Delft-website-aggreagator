@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T12:59:41.882643",
+  "last_updated": "2026-12-21T16:30:49.893712",
   "events": [
     {
       "id": "f69599eaa53006884f9a0d7787c7fad9",
@@ -111,6 +111,18 @@
       "url": "https://ch.tudelft.nl/events/",
       "start_time": "2027-01-07T12:40:00",
       "end_time": "2027-01-07T13:30:00",
+      "tickets": []
+    },
+    {
+      "id": "231b2934cab7010e9ba479a69bab20b8",
+      "title": "Chess Tournament CH, VvTP and X",
+      "type": "Event",
+      "info": "Join our friendly chess tournament, open to all levels, from curious beginners to seasoned club players. The event is organised in collaboration with CH and VvTP. Between rounds there will be plenty of time to chat, analyse games together and meet new people. Come for the competition, stay for the gezelligheid!",
+      "place": "Rhythm A+B, Aerobics, Body&Mind, Cafe 3",
+      "source": "X TU Delft",
+      "url": "https://www.x.tudelft.nl/en/activity/chess-tournament-ch-vvtp-and-x",
+      "start_time": "2027-01-10T12:00:00",
+      "end_time": "2027-01-10T13:00:00",
       "tickets": []
     },
     {
