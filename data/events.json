@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T16:30:49.893712",
+  "last_updated": "2026-12-22T14:45:27.959441",
   "events": [
     {
       "id": "f69599eaa53006884f9a0d7787c7fad9",
@@ -76,6 +76,18 @@
           ]
         }
       ]
+    },
+    {
+      "id": "46a626bcf53cbfac8ec834c2fc11bfa5",
+      "title": "Plans for 2027: Crafts en Carrot Cake",
+      "type": "Event",
+      "info": "Make your 2027 goals Pinterest-worthy! Join us for a cozy Sunday morning of crafting, tea and carrot cake. Create a bingo card or vision board you'll want to hang on your wall, instead of a list you forget about by February.",
+      "place": "Make your 2027 goals Pinterest-worthy! Join us for a cozy Sunday morning of crafting, tea and carrot cake. Create a bingo card or vision board you'll want to hang on your wall, instead of a list you forget about by February.",
+      "source": "X TU Delft",
+      "url": "https://www.x.tudelft.nl/en/activity/plans-for-2027-crafts-en-carrot-cake",
+      "start_time": "2027-01-03T10:30:00",
+      "end_time": "2027-01-03T11:30:00",
+      "tickets": []
     },
     {
       "id": "69f1b1eaad3909d043fc103ba822d143",
