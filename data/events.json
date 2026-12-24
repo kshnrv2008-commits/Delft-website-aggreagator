@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T14:35:53.858816",
+  "last_updated": "2026-12-24T14:35:52.369569",
   "events": [
     {
       "id": "f69599eaa53006884f9a0d7787c7fad9",
@@ -49,25 +49,6 @@
       "url": "https://shop.steck.nl/home/vroeg-pieken-6/date/228/2027-02-05",
       "start_time": "2026-02-05T19:30:00",
       "end_time": "2026-02-06T00:00:00",
-      "tickets": [
-        {
-          "price": null,
-          "details": [
-            "Check website"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "42d1819954f8f7233deb7d6401a9b78e",
-      "title": "STECK Blues Jam Sessie 2027",
-      "type": "Club party",
-      "info": "o.l.v. Harold van Dorth en Loek van der Knaap",
-      "place": "Steck, Delft",
-      "source": "Steck",
-      "url": "https://shop.steck.nl/home/steck-blues-jam-sessie-2027/date/226/2027-02-13",
-      "start_time": "2026-02-13T19:00:00",
-      "end_time": "2026-02-13T21:00:00",
       "tickets": [
         {
           "price": null,
