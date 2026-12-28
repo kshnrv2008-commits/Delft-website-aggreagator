@@ -1,63 +1,6 @@
 {
-  "last_updated": "2026-12-27T14:10:35.202360",
+  "last_updated": "2026-12-28T17:27:26.693632",
   "events": [
-    {
-      "id": "f69599eaa53006884f9a0d7787c7fad9",
-      "title": "FLATSTYLE 2027 After party",
-      "type": "Club party",
-      "info": "FLATSTYLE 2027 After party",
-      "place": "Steck, Delft",
-      "source": "Steck",
-      "url": "https://shop.steck.nl/home/flatstyle-2027-afterparty/date/227/2027-01-09",
-      "start_time": "2026-01-09T23:00:00",
-      "end_time": "2026-01-10T04:00:00",
-      "tickets": [
-        {
-          "price": null,
-          "details": [
-            "Check website"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4447f8df5fc9582bbd59f7f85ae16734",
-      "title": "WOODSTECK 2027",
-      "type": "Club party",
-      "info": "live muziek van toen en nu",
-      "place": "Steck, Delft",
-      "source": "Steck",
-      "url": "https://shop.steck.nl/home/woodsteck2027/date/224/2027-01-24",
-      "start_time": "2026-01-24T14:00:00",
-      "end_time": "2026-01-24T23:00:00",
-      "tickets": [
-        {
-          "price": null,
-          "details": [
-            "Check website"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "50e43bc598604b3ff50c4e581be10a8d",
-      "title": "VROEG PIEKEN | 5 februari",
-      "type": "Club party",
-      "info": "Zin om vroeg te dansen? Kom naar Vroeg Pieken!",
-      "place": "Steck, Delft",
-      "source": "Steck",
-      "url": "https://shop.steck.nl/home/vroeg-pieken-6/date/228/2027-02-05",
-      "start_time": "2026-02-05T19:30:00",
-      "end_time": "2026-02-06T00:00:00",
-      "tickets": [
-        {
-          "price": null,
-          "details": [
-            "Check website"
-          ]
-        }
-      ]
-    },
     {
       "id": "46a626bcf53cbfac8ec834c2fc11bfa5",
       "title": "Plans for 2027: Crafts en Carrot Cake",
@@ -141,6 +84,37 @@
       "start_time": "2027-01-13T18:00:00",
       "end_time": "2027-01-13T22:00:00",
       "tickets": []
+    },
+    {
+      "id": "d2a24834f5db14453cf18f4ac85e90e7",
+      "title": "Lying Down Concert",
+      "type": "Event",
+      "info": "Step into a candle-lit space where time slows down and stress melts away. At the center of the room, pianist Anne Veinberg fills the air with calm, modern piano music. Come as you are, sink into comfort, and let yourself fully exhale.",
+      "place": "Theater Hall",
+      "source": "X TU Delft",
+      "url": "https://www.x.tudelft.nl/en/activity/lying-down-concert",
+      "start_time": "2027-01-21T19:30:00",
+      "end_time": "2027-01-21T20:30:00",
+      "tickets": [
+        {
+          "price": 9.0,
+          "details": [
+            "students"
+          ]
+        },
+        {
+          "price": 15.0,
+          "details": [
+            "employees"
+          ]
+        },
+        {
+          "price": 19.0,
+          "details": [
+            "external"
+          ]
+        }
+      ]
     },
     {
       "id": "d2df0a0edb9d7a82789666be11ab7b26",
