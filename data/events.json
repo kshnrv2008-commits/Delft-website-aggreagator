@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T15:34:45.706420",
+  "last_updated": "2026-12-30T14:50:50.252495",
   "events": [
     {
       "id": "f69599eaa53006884f9a0d7787c7fad9",
@@ -107,6 +107,18 @@
       "tickets": []
     },
     {
+      "id": "cffd8ead523cf401d633f7d6c9964f37",
+      "title": "Fashion for Tomorrow - Everyday Fixes",
+      "type": "Event",
+      "info": "Have some clothes in your wardrobe that could use a little extra care? Join Fashion for Tomorrow and discover how simple repairs can give your favourite pieces a new life. Get creative, learn practical skills, and make your clothes last longer!",
+      "place": "Have some clothes in your wardrobe that could use a little extra care? Join Fashion for Tomorrow and discover how simple repairs can give your favourite pieces a new life. Get creative, learn practical skills, and make your clothes last longer!",
+      "source": "X TU Delft",
+      "url": "https://www.x.tudelft.nl/en/activity/fashion-for-tomorrow-everyday-fixes",
+      "start_time": "2027-01-07T19:00:00",
+      "end_time": "2027-01-07T20:00:00",
+      "tickets": []
+    },
+    {
       "id": "231b2934cab7010e9ba479a69bab20b8",
       "title": "Chess Tournament CH, VvTP and X",
       "type": "Event",
@@ -183,6 +195,18 @@
       "url": "https://www.tudelft.nl/evenementen/2027/sg/jan/verwantschap",
       "start_time": "2027-01-25T20:30:00",
       "end_time": "2027-01-25T21:30:00",
+      "tickets": []
+    },
+    {
+      "id": "bfbf3bdbfba3fd62379458336fcd26b9",
+      "title": "Game Nights: Bingo",
+      "type": "Event",
+      "info": "In for a fun and cosy night at X? Join us for a relaxed pubquiz night in Cafe X! No matter if you’re a beginner or advanced pubquiz player -- our game leaders will make sure everyone can join in!",
+      "place": "Cafe X",
+      "source": "X TU Delft",
+      "url": "https://www.x.tudelft.nl/en/activity/game-nights-bingo",
+      "start_time": "2027-12-11T19:00:00",
+      "end_time": "2027-12-11T20:00:00",
       "tickets": []
     },
     {
