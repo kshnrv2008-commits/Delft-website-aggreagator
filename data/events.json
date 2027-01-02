@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T15:31:19.202504",
+  "last_updated": "2027-01-02T14:14:10.116019",
   "events": [
     {
       "id": "310587b7733c899eec416c233593645e",
@@ -60,6 +60,25 @@
       "start_time": "2027-01-07T19:00:00",
       "end_time": "2027-01-07T20:00:00",
       "tickets": []
+    },
+    {
+      "id": "1f3eff59a4cb7cc45bd901df8854a77b",
+      "title": "FLATSTYLE 2027 After party",
+      "type": "Club party",
+      "info": "FLATSTYLE 2027 After party",
+      "place": "Steck, Delft",
+      "source": "Steck",
+      "url": "https://shop.steck.nl/home/flatstyle-2027-afterparty/date/227/2027-01-09",
+      "start_time": "2027-01-09T23:00:00",
+      "end_time": "2027-01-10T04:00:00",
+      "tickets": [
+        {
+          "price": null,
+          "details": [
+            "Check website"
+          ]
+        }
+      ]
     },
     {
       "id": "231b2934cab7010e9ba479a69bab20b8",
@@ -129,6 +148,25 @@
       ]
     },
     {
+      "id": "c123f3540b00ba9c0c0f68991f91e2c3",
+      "title": "WOODSTECK 2027",
+      "type": "Club party",
+      "info": "live muziek van toen en nu",
+      "place": "Steck, Delft",
+      "source": "Steck",
+      "url": "https://shop.steck.nl/home/woodsteck2027/date/224/2027-01-24",
+      "start_time": "2027-01-24T14:00:00",
+      "end_time": "2027-01-24T23:00:00",
+      "tickets": [
+        {
+          "price": null,
+          "details": [
+            "Check website"
+          ]
+        }
+      ]
+    },
+    {
       "id": "d2df0a0edb9d7a82789666be11ab7b26",
       "title": "Filosofie en... | Verwantschap",
       "type": "Filosofie en...",
@@ -139,6 +177,63 @@
       "start_time": "2027-01-25T20:30:00",
       "end_time": "2027-01-25T21:30:00",
       "tickets": []
+    },
+    {
+      "id": "e054e23935a9b844d139bd4ff23564bc",
+      "title": "VROEG PIEKEN | 5 februari",
+      "type": "Club party",
+      "info": "Zin om vroeg te dansen? Kom naar Vroeg Pieken!",
+      "place": "Steck, Delft",
+      "source": "Steck",
+      "url": "https://shop.steck.nl/home/vroeg-pieken-6/date/228/2027-02-05",
+      "start_time": "2027-02-05T19:30:00",
+      "end_time": "2027-02-06T00:00:00",
+      "tickets": [
+        {
+          "price": null,
+          "details": [
+            "Check website"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b6f3c968e3a0d692be63d23394cef12d",
+      "title": "STECK Blues Gitaar Workshop 2027",
+      "type": "Club party",
+      "info": "door Harold van Dorth en Loek van der Knaap",
+      "place": "Steck, Delft",
+      "source": "Steck",
+      "url": "https://shop.steck.nl/home/steck-blues-gitaar-workshop-2027/date/225/2027-02-13",
+      "start_time": "2027-02-13T16:30:00",
+      "end_time": "2027-02-13T18:00:00",
+      "tickets": [
+        {
+          "price": null,
+          "details": [
+            "Check website"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "58949279706f67560895a862320660b1",
+      "title": "STECK Blues Jam Sessie 2027",
+      "type": "Club party",
+      "info": "o.l.v. Harold van Dorth en Loek van der Knaap",
+      "place": "Steck, Delft",
+      "source": "Steck",
+      "url": "https://shop.steck.nl/home/steck-blues-jam-sessie-2027/date/226/2027-02-13",
+      "start_time": "2027-02-13T19:00:00",
+      "end_time": "2027-02-13T21:00:00",
+      "tickets": [
+        {
+          "price": null,
+          "details": [
+            "Check website"
+          ]
+        }
+      ]
     },
     {
       "id": "bfbf3bdbfba3fd62379458336fcd26b9",
